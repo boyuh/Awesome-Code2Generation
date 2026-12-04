@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+<title id="title">Awesome Code2Generation</title><desc id="desc">Code-driven image, video and audio generation.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c36"/><stop offset="1" stop-color="#17384b"/></linearGradient><linearGradient id="accent"><stop stop-color="#59e2b3"/><stop offset="1" stop-color="#66bdff"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a7d7ec" stroke-opacity=".045"/></pattern></defs>
+<rect width="1280" height="320" rx="20" fill="url(#bg)"/><rect width="1280" height="320" rx="20" fill="url(#grid)"/>
+<rect x="54" y="48" width="96" height="5" rx="2.5" fill="url(#accent)"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="54" y="117" fill="#f4f8ff" font-size="48" font-weight="700">Awesome Code2Generation</text><text x="56" y="156" fill="#bbd4e5" font-size="21">Code-driven Image, Video and Audio Generation</text>
+<text x="56" y="231" fill="#87a7bd" font-size="14" letter-spacing="1.2">PAPERS  /  BENCHMARKS  /  DATASETS  /  TOOLS</text>
+<g fill="#132d43" stroke="#45647b" stroke-opacity=".8"><rect x="810" y="62" width="124" height="194" rx="16"/><rect x="950" y="62" width="124" height="194" rx="16"/><rect x="1090" y="62" width="124" height="194" rx="16"/></g>
+<g fill="none" stroke="#6ee3bf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="839" y="102" width="66" height="56" rx="6"/><circle cx="884" cy="117" r="6"/><path d="m842 151 19-20 16 16 9-9 17 14"/>
+<rect x="977" y="102" width="70" height="56" rx="7"/><path d="m1005 116 18 14-18 14Z"/>
+<path d="M1119 117v26m10-39v52m11-65v78m11-59v40m11-48v56m11-37v18m11-27v36"/></g>
+<g fill="#e5f2fa" font-size="17" font-weight="600" text-anchor="middle"><text x="872" y="204">Code2Image</text><text x="1012" y="204">Code2Video</text><text x="1152" y="204">Code2Audio</text></g>
+</g></svg>
