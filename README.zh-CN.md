@@ -6,6 +6,7 @@
   <a href="https://awesome.re/"><img src="https://awesome.re/badge.svg" alt="Awesome" /></a>
   <a href="README.md"><img src="https://img.shields.io/badge/English-Click-yellow" alt="English" /></a>
   <a href="README.zh-CN.md"><img src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E7%82%B9%E5%87%BB%E6%9F%A5%E7%9C%8B-orange" alt="简体中文" /></a>
+  <a href="https://github.com/boyuh/Awesome-Code2Generation"><img src="https://visitor-badge.laobi.icu/badge?page_id=boyuh.Awesome-Code2Generation" alt="Visitors" /></a>
 </p>
 
 > [!TIP]
@@ -762,3 +763,12 @@ Code2Generation 指通过生成或修改程序来创作图像、视频和音频�
 | **[rongzizi/Awesome-LLM-for-Chart](https://github.com/rongzizi/Awesome-LLM-for-Chart)** | 2025-06-09 | 图表到代码与数据可视化 | [GitHub](https://github.com/rongzizi/Awesome-LLM-for-Chart) ![Star](https://img.shields.io/github/stars/rongzizi/Awesome-LLM-for-Chart.svg?style=social&label=Star) |
 | **[xjywhu/Awesome-Multimodal-LLM-for-Code](https://github.com/xjywhu/Awesome-Multimodal-LLM-for-Code)** | 2024-09-06 | 多模态代码综述与视觉代码应用 | [GitHub](https://github.com/xjywhu/Awesome-Multimodal-LLM-for-Code) ![Star](https://img.shields.io/github/stars/xjywhu/Awesome-Multimodal-LLM-for-Code.svg?style=social&label=Star) |
 | **[dinhviettoanle/survey-music-nlp](https://github.com/dinhviettoanle/survey-music-nlp)** | 2024-02-16 | 符号记谱与语言音乐模型 | [GitHub](https://github.com/dinhviettoanle/survey-music-nlp) ![Star](https://img.shields.io/github/stars/dinhviettoanle/survey-music-nlp.svg?style=social&label=Star) |
+
+<p align="center">
+  <a href="https://www.star-history.com/?repos=boyuh%2FAwesome-Code2Generation&amp;type=date&amp;legend=top-left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=boyuh/Awesome-Code2Generation&amp;type=date&amp;legend=top-left&amp;theme=dark" />
+      <img src="https://api.star-history.com/chart?repos=boyuh/Awesome-Code2Generation&amp;type=date&amp;legend=top-left" alt="Awesome Code2Generation 的 GitHub Star 增长趋势" width="720" />
+    </picture>
+  </a>
+</p>
